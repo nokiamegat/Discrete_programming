@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Дробно-линейное программирование</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<div class="container">
+			<div class="card">
+				<h1>Решение задач дробно-линейного программирования</h1>
+				<div class="subtitle">Задайте количество переменных и ограничений, затем заполните задачу</div>
+
+				<div class="toolbar">
+					<label>
+						Переменных (n): <input type="number" id="numVars" value="" placeholder="2" min="1" max="10" />
+					</label>
+					<label>
+						Ограничений (m): <input type="number" id="numCons" value="" placeholder="2" min="1" max="10" />
+					</label>
+					<button onclick="buildInputs(); saveState();">Применить размер</button>
+					<button onclick="clearInputs()">Очистить поля</button>
+				</div>
+
+				<div id="inputArea"></div>
+
+				<button class="primary" onclick="solveFLP()">Решить задачу</button>
+			</div>
+
+			<div class="card" id="outputCard" style="display: none;">
+				<h2>Ход решения</h2>
+				<div id="outputArea"></div>
+			</div>
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+</html>
